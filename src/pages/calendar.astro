@@ -1,0 +1,18 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Calendar" description="Upcoming events at Troutdale Community Church">
+  <section class="site-container py-16 md:py-24">
+    <h1 class="h1 mb-8 text-center">Calendar</h1>
+    <div class="mx-auto max-w-5xl">
+      <script
+        is:inline
+        src="https://troutdalechurch.churchcenter.com/assets/calendar_embed.js"
+        data-view="list"
+        data-show-filter="true"
+        data-height="auto"
+      ></script>
+    </div>
+  </section>
+</BaseLayout>
