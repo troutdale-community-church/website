@@ -30,9 +30,15 @@ const navConfig: navItem[] = [
 		]
 	},
 	{
-		text: "Ministries",
-		dropdown: ministries.map((ministry) => ({ text: ministry.data.title, link: `/ministries/${ministry.id}` })),
-	},
+    text: "Ministries",
+    dropdown: [
+      ...ministries.map((ministry) => ({ text: ministry.data.title, link: `/ministries/${ministry.id}` })),
+      {
+        text: "Calendar",
+        link: "/calendar",
+      },
+    ],
+  },
 	{
 		text: "Sermons",
 		link: "/sermons",
